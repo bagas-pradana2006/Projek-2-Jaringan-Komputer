@@ -140,3 +140,5 @@ Wireshark secara default menganggap TCP port 5000 sebagai protokol IPA (GSM over
 
 - Jika client UDP mencatat semua pesan sebagai `lost` dan selesai dalam sekejap, server UDP kemungkinan belum berjalan. Windows melaporkan port tujuan yang tertutup sebagai `ConnectionResetError` (WinError 10054).
 - `TCP_NODELAY` diaktifkan di server dan client TCP untuk mematikan algoritma Nagle, sehingga RTT tidak tertunda oleh penahanan segmen kecil dan perbandingan dengan UDP tetap adil.
+
+
