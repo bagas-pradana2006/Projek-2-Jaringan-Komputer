@@ -134,6 +134,8 @@ Capture dilakukan di **laptop client** pada interface Wi-Fi dengan capture filte
 
 Wireshark secara default menganggap TCP port 5000 sebagai protokol IPA (GSM over IP), sehingga paket data TCP tampil sebagai **RSL [Malformed Packet]**. Paketnya sebenarnya normal. Untuk menampilkannya dengan benar, buka **Analyze → Decode As…**, isi baris *TCP port* = `5000`, ubah kolom *Current* menjadi **(none)**, lalu klik **Save** dan **OK**.
 
+
+
 ## Catatan khusus Windows
 
 - Jika client UDP mencatat semua pesan sebagai `lost` dan selesai dalam sekejap, server UDP kemungkinan belum berjalan. Windows melaporkan port tujuan yang tertutup sebagai `ConnectionResetError` (WinError 10054).
